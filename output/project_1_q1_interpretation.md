@@ -12,10 +12,10 @@ Rather than relying on a single survey item, we construct a **Composite Loyalty 
 
 | Item  | Statement                                                            |
 | ----- | -------------------------------------------------------------------- |
-| Q14.1 | "I am a committed supporter of the Swans"                            |
-| Q14.2 | "I often talk to other people about the Swans"                       |
+| Q14.1 | "My support for the Swans is greater than for any other team in any sport."                            |
+| Q14.2 | "I would prefer to be a spectator at a Swans game than at any other kind of sporting event."                       |
 | Q14.5 | "No matter what, I will remain a devoted supporter of the Swans"     |
-| Q14.6 | "When someone criticizes the Swans, it feels like a personal insult" |
+| Q14.6 | "When my Swans membership renewal comes, I do not have to consider whether or not to renew; renewal is automatic." |
 
 Using a multi-item composite rather than a single survey question reduces measurement error and increases the robustness of the target variable. To validate this approach, we computed **Cronbach's Alpha = 0.8259**, which exceeds the 0.70 threshold for acceptable internal consistency, confirming that these four items reliably measure the same underlying loyalty construct.
 
